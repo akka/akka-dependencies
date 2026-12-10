@@ -13,7 +13,7 @@ object Dependencies {
     val AkkaHttp = "10.8.0"
     val AkkaManagement = "1.7.0"
     val AkkaProjections = "1.7.2"
-    val AkkaGrpc = "2.6.0"
+    val AkkaGrpc = "2.6.1"
     val AkkaPersistenceCassandra = "1.4.1"
     val AkkaPersistenceDynamoDb = "2.1.1"
     val AkkaPersistenceJdbc = "5.6.0"
