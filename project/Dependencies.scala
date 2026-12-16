@@ -9,7 +9,7 @@ object Dependencies {
     // To update Cinnamon version, change the plugin version
     // in project/plugins.sbt
     val AkkaDependenciesMinor = "26.11"
-    val Akka = "2.11.1"
+    val Akka = "2.11.2"
     val AkkaHttp = "10.8.0"
     val AkkaManagement = "1.7.0"
     val AkkaProjections = "1.7.3"
